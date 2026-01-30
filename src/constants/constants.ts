@@ -1,0 +1,36 @@
+import dotenv from "dotenv";
+dotenv.config();
+
+export const PORT = process.env.PORT || 3000;
+export const DATABASE_URL = process.env.DATABASE_URL || "";
+export const JWT_SECRET = process.env.JWT_SECRET || "building_project_101";
+export const JWT_EXPIRY = "7d";
+
+export const ERROR_MESSAGES = {
+  INVALID_REQUEST: "INVALID_REQUEST",
+  EMAIL_ALREADY_EXISTS: "EMAIL_ALREADY_EXISTS",
+  INVALID_CREDENTIALS: "INVALID_CREDENTIALS",
+  UNAUTHORIZED: "UNAUTHORIZED",
+  FORBIDDEN: "FORBIDDEN",
+  HOTEL_NOT_FOUND: "HOTEL_NOT_FOUND",
+  ROOM_NOT_FOUND: "ROOM_NOT_FOUND",
+  ROOM_ALREADY_EXISTS: "ROOM_ALREADY_EXISTS",
+  ROOM_NOT_AVAILABLE: "ROOM_NOT_AVAILABLE",
+  INVALID_DATES: "INVALID_DATES",
+  INVALID_CAPACITY: "INVALID_CAPACITY",
+  BOOKING_NOT_FOUND: "BOOKING_NOT_FOUND",
+  ALREADY_CANCELLED: "ALREADY_CANCELLED",
+  CANCELLATION_DEADLINE_PASSED: "CANCELLATION_DEADLINE_PASSED",
+  ALREADY_REVIEWED: "ALREADY_REVIEWED",
+  BOOKING_NOT_ELIGIBLE: "BOOKING_NOT_ELIGIBLE",
+} as const;
+
+export const SUCCESS_MESSAGES = {
+  USER_CREATED: "User created successfully",
+  LOGIN_SUCCESS: "Login sucessfull",
+  HOTEL_CREATED: "Hotel created successfully",
+  ROOM_CREATED: "Room created successfully",
+  BOOKING_CREATED: "Booking created successfully",
+  BOOKING_CANCELLED: "Booking cancelled successfully",
+  REVIEW_CREATED: "Review created successfully",
+} as const;
